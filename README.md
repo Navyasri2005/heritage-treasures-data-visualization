@@ -1,52 +1,55 @@
-# Heritage Treasures: An In-Depth Analysis of UNESCO World Heritage Sites (2019)
+# Heritage Treasures Data Visualization - Tableau Dashboards
 
-## 📊 Project Overview
-This project visualizes the UNESCO World Heritage Sites (2019) dataset using Tableau dashboards. It enables heritage officers, researchers, and policy makers to explore interactive visual insights on site distributions, risk status, and historical inscription trends globally.
+## Project Overview
+A Tableau-based visualization project analyzing UNESCO World Heritage Sites from 2019, demonstrating exploratory data analysis and geographic visualization skills essential for data analysis roles.
 
-## 🎯 Objectives
-- Visualize the distribution of heritage sites by country and region.
-- Identify endangered sites through risk status charts.
-- Analyze site inscription trends over the years.
-- Provide exportable, cloud-hosted interactive dashboards for decision-making.
+## Key Objectives
+- Visualize UNESCO World Heritage Site distribution and trends
+- Analyze endangered sites and inscription patterns
+- Provide geographical insights into world heritage locations
+- Support research and academic analysis of cultural heritage data
 
-## 📑 Features
-- **Treemap**: Number of heritage sites per country.
-- **Pie Chart**: Proportion of 'In Danger' vs. 'Not in Danger' sites.
-- **Line Chart**: Heritage site inscription trends by year and region.
-- **Bar Charts**: Top countries by site count.
-- **Geographical Map**: Location of top 10 heritage sites worldwide.
-- **Category-wise Distribution**: Cultural, Natural, and Mixed heritage site counts.
+## Features & Capabilities
+- **Treemap Visualization**: hierarchical view of heritage sites by category and country
+- **Pie Charts**: Distribution of sites by status (endangered vs. inscribed)
+- **Line Charts**: Inscription trends over time (2000-2019)
+- **Geographical Map**: Interactive map showing site locations worldwide
+- **Category-wise Distribution**: Analysis by site type (cultural, natural, mixed)
+- **Top Countries**: Ranking of countries by number of heritage sites
+- **Top Sites**: Identification of most significant heritage locations
 
-## 🗂️ Dataset
-- **Source:** [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/)
-- **Dataset Year:** 2019
-- Includes attributes such as country, region, category, risk status, date of inscription, and site location.
+## Dataset
+- **Source**: UNESCO World Heritage Sites dataset (2019)
+- **Records**: Multiple sites across categories and countries
+- **Timeframe**: Inscription years from 1978-2019
+- **Categories**: Cultural, Natural, and Mixed heritage sites
 
-## 🛠️ Tools & Technologies
-- Tableau Desktop / Tableau Public
-- MySQL (for dataset storage — optional)
-- Cloud hosting (AWS / Azure — optional for deployment)
+## Technical Details
+- **Tool**: Tableau Desktop / Public Edition
+- **Visualization Types**: Treemaps, Pie Charts, Line Charts, Symbol Maps, Bar Charts
+- **Data Source**: CSV/Excel file of UNESCO heritage site data
+- **Calculations**: Custom Tableau calculations for percentages, rankings, and trends
 
-## 📈 Dashboards Preview
-- **UNESCO World Heritage Site Review**
-![WhatsApp Image 2025-06-27 at 20 34 24_9063457b](https://github.com/user-attachments/assets/572b9f25-840a-4d8d-913d-8f5be9714bfd)
+## Getting Started
+1. Download Tableau Public or Desktop
+2. Open the Tableau workbook file
+3. Connect to the UNESCO heritage sites dataset
+4. Explore the different visualization sheets
+5. Interact with filters and parameters to drill down into specific analyses
 
-- **Global Overview of UNESCO World Heritage Sites**
-![WhatsApp Image 2025-06-27 at 20 36 30_4b3b028a](https://github.com/user-attachments/assets/796dfc9d-747e-4614-be71-b121eac4df92)
+## Contact & Connect
+- **Email**: navyasrigude3@gmail.com
+- **LinkedIn**: [linkedin.com/in/navyasrigude032](https://www.linkedin.com/in/navyasrigude032)
+- **GitHub**: [github.com/Navyasri2005](https://github.com/Navyasri2005)
 
+## Data Analyst Portfolio Highlight
+This project demonstrates skills in:
+- Tableau data visualization and dashboard creation
+- Geographic information system (GIS) basics
+- Exploratory Data Analysis (EDA)
+- Cultural and trend data analysis
+- Interactive dashboard design
+- Storytelling with data visualizations
 
-
-## 📌 Future Enhancements
-- Integration with live UNESCO API for real-time updates.
-- Advanced multi-filter options and risk prediction models.
-- Mobile-friendly dashboard layout.
-
-## 📃 License
-This project is created for academic and research purposes.
-
-## 📬 Contact
-For questions, feedback, or collaboration:
-- **Name:** G Navya Sri
-- **Email:** navyasrigude3@gmail.com
-- **GitHub:** https://github.com/Navyasri2005
-
+---
+*Created by Navya Sri Gude | Data Analytics & Visualization Portfolio*
